@@ -1,0 +1,8 @@
+# Package management
+venv/
+
+# IDE
+.idea/
+
+# Cached files
+*.pyc
